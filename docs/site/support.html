@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — SocialMediaManager</title>
+  <meta name="description" content="Support and FAQ for SocialMediaManager: getting help, credentials and tokens, expired tokens, and privacy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="index.html">SocialMediaManager</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/svastrum/SocialMediaManager">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Support</h1>
+    <p>
+      SocialMediaManager is an independent, open-architecture app with no developer-operated
+      servers and no user accounts. Most questions are about connecting your own platform
+      credentials — the FAQ below covers the common cases.
+    </p>
+
+    <h2>Getting help</h2>
+    <ul class="tight">
+      <li><strong>Bugs and feature requests:</strong> open an issue on the
+        <a href="https://github.com/svastrum/SocialMediaManager/issues">GitHub issue
+        tracker</a>. <!-- FILL IN: confirm this issues URL is the intended public support channel. -->
+        Please include your device model, iOS version, and (for publishing problems) which
+        platform failed and the error message shown in the app.</li>
+      <li><strong>Privacy questions:</strong> see the <a href="privacy.html">Privacy Policy</a>
+        and contact the address listed there.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>Where do I get the credentials the app asks for?</h3>
+    <p>
+      The app never creates accounts for you and never sees a third party's credentials except
+      the ones you paste or connect yourself:
+    </p>
+    <ul class="tight">
+      <li><strong>YouTube:</strong> tap Connect and sign in with Google in the system browser
+        (OAuth). You need your own Google Cloud project with the YouTube Data API enabled and an
+        OAuth client for iOS.</li>
+      <li><strong>Telegram:</strong> create a bot with <code>@BotFather</code> on Telegram and
+        paste the bot token (and your chat ID) into Settings.</li>
+      <li><strong>Facebook / Instagram:</strong> you need a Meta developer app and a Page access
+        token with the permissions Instagram and Facebook publishing require.</li>
+      <li><strong>X (Twitter):</strong> you need a developer account and OAuth credentials from
+        the X developer portal.</li>
+      <li><strong>TikTok:</strong> you need a TikTok for Developers app and an access token with
+        the content-posting scopes.</li>
+    </ul>
+    <p>
+      See the platform setup guide in the
+      <a href="https://github.com/svastrum/SocialMediaManager">repository</a>
+      (<code>Configuration.md</code>) for details.
+    </p>
+
+    <h3>My token expired or publishing stopped working. What now?</h3>
+    <p>
+      Platform tokens expire or get revoked for many reasons. The app stores whatever token you
+      give it and does not manage renewals for every platform:
+    </p>
+    <ul class="tight">
+      <li><strong>YouTube</strong> uses OAuth with refresh: if publishing fails with an
+        authorization error, use Connect again to re-authorize.</li>
+      <li><strong>Other platforms:</strong> generate a fresh token in the platform's developer
+        portal and replace it in the app's Settings screen. Old tokens keep working until the
+        platform revokes them; a revoked token simply produces an authentication error on the
+        next publish.</li>
+    </ul>
+    <p>
+      If a publish fails, the app shows the platform's error for that post — check it first; it
+      usually says whether the problem is credentials, content limits, or the platform itself.
+    </p>
+
+    <h3>Does the app upload my posts anywhere else?</h3>
+    <p>
+      No. There is no SocialMediaManager server. Content goes only from your device to the
+      platforms you select, over HTTPS, using your own credentials. See the
+      <a href="privacy.html">Privacy Policy</a>.
+    </p>
+
+    <h3>What happens to my data if I delete the app?</h3>
+    <p>
+      All posts, media files, and credentials are stored only on your device and are removed
+      when you uninstall the app (or when you delete individual posts / credentials inside the
+      app). The developer holds no copy, so nothing can be recovered remotely.
+    </p>
+
+    <h3>My YouTube connection says the app is "unverified".</h3>
+    <p>
+      Google requires apps using the YouTube API in "testing" mode to list test users. Until
+      the developer's Google project passes verification (or your own Google Cloud project is
+      used and configured), only accounts added as test users can complete the Google consent
+      screen. This is a Google policy, not an app defect.
+    </p>
+
+    <h3>I found a bug / want a feature.</h3>
+    <p>
+      Please <a href="https://github.com/svastrum/SocialMediaManager/issues">open an issue on
+      GitHub</a>. Clear reproduction steps and screenshots help a lot.
+    </p>
+  </main>
+
+  <footer class="site">
+    SocialMediaManager — an independent app. Not affiliated with, or endorsed by, Facebook,
+    Instagram, X, YouTube, TikTok, or Telegram.
+  </footer>
+</body>
+</html>

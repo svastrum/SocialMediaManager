@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SocialMediaManager</title>
+  <meta name="description" content="Privacy Policy for SocialMediaManager: all data is stored on your device; the app collects nothing and runs no servers.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="index.html">SocialMediaManager</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/svastrum/SocialMediaManager">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy for SocialMediaManager</h1>
+    <p class="muted">Effective date: <!-- FILL IN: date this policy goes live -->[DATE]</p>
+
+    <h2>The short version</h2>
+    <p>
+      SocialMediaManager collects <strong>no data whatsoever</strong>. We have no servers, no
+      accounts, no analytics, no crash reporting, and no third-party SDKs. Your posts, your
+      photos and videos, and your platform credentials are stored only on your device, and the
+      only place your content ever goes is directly to the social platforms <em>you</em> choose,
+      using credentials <em>you</em> provide.
+    </p>
+
+    <h2>Data stored on your device</h2>
+    <p>All of the following stays on your device. None of it is transmitted to the app's
+      developer or to anyone else except, when you explicitly publish, to the social platform
+      you selected:</p>
+    <ul class="tight">
+      <li><strong>Your posts</strong> — title, text, and publication status records — are stored
+        in a local database (SwiftData) inside the app's sandbox.</li>
+      <li><strong>Your media</strong> — photos and videos you attach — are stored as files in the
+        app's Application Support container on your device.</li>
+      <li><strong>Your credentials</strong> — API tokens, access and refresh tokens, bot tokens,
+        and related secrets — are stored in the iOS Keychain, the operating system's encrypted
+        credential storage.</li>
+      <li><strong>Photo library access</strong> — when you attach media, the system photo picker
+        gives the app access only to the specific items you select. The app does not browse or
+        scan your photo library.</li>
+    </ul>
+
+    <h2>Data you send to third-party platforms</h2>
+    <p>
+      When you tap Publish, the app sends your post content (text and/or media) and your own
+      credentials directly from your device to the API of each platform you selected:
+    </p>
+    <ul class="tight">
+      <li><strong>YouTube</strong> — your video, title, and description to the YouTube Data API, authenticated with the OAuth credentials you obtained via Google sign-in.</li>
+      <li><strong>Facebook</strong> — your post text, photos, or videos to the Meta Graph API, authenticated with the Page access token you provide.</li>
+      <li><strong>Instagram</strong> — your photos, videos, or carousels and captions to the Instagram Graph API (Meta), authenticated with the credentials you provide.</li>
+      <li><strong>X (Twitter)</strong> — your post text and media to the X API, authenticated with the OAuth credentials you provide.</li>
+      <li><strong>TikTok</strong> — your videos, images, or text to the TikTok APIs, authenticated with the credentials you provide.</li>
+      <li><strong>Telegram</strong> — your message and media to the Telegram Bot API, authenticated with the bot token you provide.</li>
+    </ul>
+    <p>
+      All of these connections use HTTPS. The developer of SocialMediaManager never receives,
+      stores, proxies, or processes any of this content. Once content is published, it is
+      governed by the privacy policy and terms of the respective platform, not by this policy.
+    </p>
+
+    <h2>What the developer does NOT do</h2>
+    <ul class="tight">
+      <li>Does not collect, transmit, or sell any personal information.</li>
+      <li>Does not operate any server that receives your data.</li>
+      <li>Does not include analytics, advertising, or tracking SDKs.</li>
+      <li>Does not use your data for tracking or for linking it to other companies' data.</li>
+      <li>Does not require you to create an account with the app or the developer.</li>
+    </ul>
+
+    <h2>Data retention and deletion</h2>
+    <p>
+      Everything the app stores lives on your device and remains there until you delete it:
+    </p>
+    <ul class="tight">
+      <li>Delete a post inside the app to remove its content, its publication records, and its
+        media files.</li>
+      <li>Remove a platform's credentials from the app's Settings screen at any time.</li>
+      <li><strong>Uninstalling the app removes all locally stored data</strong> — posts, media
+        files, and Keychain credentials associated with the app.</li>
+    </ul>
+    <p>
+      Because the developer holds no copy of your data, there is nothing for us to export,
+      correct, or delete on our side. Under applicable data protection laws (including GDPR and
+      CCPA), your rights are therefore exercised entirely through the app itself, as described
+      above. Content that has already been published to a social platform is subject to that
+      platform's own deletion and data policies.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      SocialMediaManager is not directed to children under 13 (or the minimum digital consent age
+      in your jurisdiction), and it collects no data from anyone. Minors should use the app only
+      with parental guidance and in accordance with the terms of the social platforms they
+      connect.
+    </p>
+
+    <h2>"As is" data handling</h2>
+    <p>
+      The app and all locally stored data are provided "as is", without warranty of any kind.
+      You are responsible for the credentials you store in the app and for the content you
+      publish. The developer cannot recover locally stored data that is lost — for example, if
+      you delete the app, restore your device from a backup that excludes it, or lose the
+      device.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted at this URL with a revised
+      effective date.
+    </p>
+
+    <div class="card warn">
+      <h2 style="margin-top:0">Contact</h2>
+      <p>
+        <!-- FILL IN BEFORE SUBMISSION: replace the placeholder address below with a real,
+        monitored email address. App Store Connect requires a working privacy contact. -->
+        Questions about this privacy policy: <strong>[CONTACT-EMAIL-PLACEHOLDER — replace with
+        your real support email]</strong>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site">
+    SocialMediaManager — an independent app. Not affiliated with, or endorsed by, Facebook,
+    Instagram, X, YouTube, TikTok, or Telegram.
+  </footer>
+</body>
+</html>
